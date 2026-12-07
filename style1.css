@@ -1,0 +1,272 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F6F3EA;
+    color: #24352E;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    background-color: #FFFFFF;
+}
+
+.logo {
+    font-size: 27px;
+    color: #24352E;
+}
+
+.logo span,
+footer span {
+    color: #C9795D;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #24352E;
+    font-size: 14px;
+}
+
+.nav-button {
+    text-decoration: none;
+    background-color: #315C4C;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 75px 8%;
+    gap: 40px;
+    background-color: #F6F3EA;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.tagline {
+    color: #C9795D;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #24352E;
+}
+
+.hero h1 span {
+    color: #315C4C;
+}
+
+.description {
+    color: #68756D;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #315C4C;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.hero-image img {
+    width: 430px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.categories {
+    text-align: center;
+    padding: 55px 8%;
+    background-color: #DCE7DD;
+}
+
+.categories h2,
+.section-heading h2 {
+    font-size: 30px;
+    color: #24352E;
+}
+
+.section-description {
+    color: #68756D;
+    margin-top: 10px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.category {
+    background-color: #315C4C;
+    color: white;
+    padding: 15px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.books {
+    padding: 70px 8%;
+    background-color: #F6F3EA;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.view-all {
+    color: #315C4C;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.book-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.book-card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(36, 53, 46, 0.08);
+}
+
+.book-cover {
+    height: 220px;
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F6F3EA;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.book-cover img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.book-info {
+    padding: 5px 18px 20px;
+}
+
+.book-info h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+    color: #24352E;
+}
+
+.book-info p {
+    color: #829087;
+    font-size: 13px;
+}
+
+.book-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.book-bottom span {
+    font-weight: bold;
+    color: #315C4C;
+}
+
+.book-bottom a {
+    color: #C9795D;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.about {
+    background-color: #DCE7DD;
+    text-align: center;
+    padding: 65px 15%;
+}
+
+.about h2 {
+    font-size: 29px;
+    margin-bottom: 18px;
+    color: #24352E;
+}
+
+.about p {
+    color: #68756D;
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #24352E;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #DCE7DD;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 22px;
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    .book-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image img {
+        width: 330px;
+    }
+}
+
